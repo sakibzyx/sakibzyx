@@ -15,7 +15,7 @@ Structural Engineering • Structural Analysis • Earthquake Engineering • Se
 | **Productivity Tools** | MS Word, MS Excel, MS PowerPoint, Canva |
 | **Development & Typesetting** | Git, GitHub, VS Code, LaTeX |
 
-[![Skills](https://skillicons.dev/icons?i=python,git,github,vscode,latex)]
+![Skills](https://skillicons.dev/icons?i=python,git,github,vscode,latex)
 
 ### Featured Projects
 
