@@ -1,28 +1,37 @@
-### 🏗️ Building practical software & structural tools for Civil Engineering
+## Md Sakibul Hasan
+**Civil Engineering Student | Structural Engineering & Engineering Automation**
 
-Hi! I'm **Md Sakibul Hasan**, a **B.Sc. in Civil Engineering** student at **DUET** (Gazipur, Bangladesh). I love combining Civil Engineering fundamentals with **Python**, **Excel automation**, and modern engineering tools to solve real-world structural and estimation problems.
+B.Sc. in Civil Engineering candidate at **Dhaka University of Engineering & Technology (DUET), Gazipur, Bangladesh**. I combine core Civil Engineering principles with **Python** and **Excel automation** to build practical tools for structural analysis, reinforced concrete design, and construction estimation.
 
-* 🏛️ Pursuing B.Sc. in Civil Engineering at **Dhaka University of Engineering & Technology (DUET)**
-* 💻 Building Python tools & calculators for structural analysis and reinforced concrete design
-* 📊 Creating practical estimation & cost analysis workflows for construction projects
-* 🎥 Sharing tutorials on engineering software, Python for Civil Engineers, and core concepts
+### Field of Interest
+Structural Engineering • Structural Analysis • Earthquake Engineering • Seismic-Resistant Design • Sustainable Infrastructure
 
----
+### Focus Areas
+- **Structural Engineering:** Developing Python-based tools for structural analysis and reinforced concrete design
+- **Quantity Estimation & Cost Analysis:** Building structured estimation workflows for construction projects
+- **Engineering Education:** Producing tutorials on engineering software, Python for Civil Engineers, and fundamental concepts
 
-### Enthusiast For
+### Technical Skills
+
+| Category | Tools |
+|---|---|
+| **Drafting & Analysis** | AutoCAD, ETABS |
+| **Programming Languages** | Python |
+| **Productivity Tools** | MS Word, MS Excel, MS PowerPoint, Canva |
+| **Development & Typesetting** | Git, GitHub, Linux, VS Code, LaTeX |
 
 [![Skills](https://skillicons.dev/icons?i=python,git,github,linux,vscode,latex)](https://skillicons.dev)
 
----
+### Featured Projects
 
-### Featured Projects & Tools
+**[Development Length Calculator](https://sakibzyx.github.io/Development-Length/)**
+A Python-based tool that computes tension and compression development lengths for reinforcing bars in accordance with ACI 318 provisions.
 
-* 📐 **[Python-Based Development Length Calculator](https://sakibzyx.github.io/Development-Length/)** — Calculates tension & compression development length for reinforcing bars based on ACI 318 provisions.
-* 🏗️ **[Python-Based Structural Beam Analyzer & Deflection Solver](https://sakibzyx.github.io/projects)** — Beam analysis and deflection solver built for Civil Engineering coursework.
-* 🏢 **[Six-Story (G+5) Residential Building Estimation & Cost Analysis System](https://sakibzyx.github.io/resources)** — Excel-based estimation tool featuring floor-wise quantities, BOQ, WBS dashboard, and a 16-section project report.
+**[Structural Beam Analyzer & Deflection Solver](https://sakibzyx.github.io/projects)**
+A Python-based beam analysis and deflection solver developed to support Civil Engineering coursework.
 
----
+**[G+5 Residential Building: Estimation & Cost Analysis System](https://sakibzyx.github.io/resources)**
+An Excel-based estimation system for a six-story residential building, including floor-wise quantity take-offs, a Bill of Quantities (BOQ), a WBS dashboard, and a 16-section project report.
 
 ### Portfolio & Links
-
-🌐 **Portfolio:** [sakibzyx.github.io](https://sakibzyx.github.io/) • 📄 **CV:** [sakibzyx.github.io/cv](https://sakibzyx.github.io/cv/) • 📦 **Resources:** [sakibzyx.github.io/resources](https://sakibzyx.github.io/resources)
+[Portfolio](https://sakibzyx.github.io/) | [Curriculum Vitae](https://sakibzyx.github.io/cv/) | [Resources](https://sakibzyx.github.io/resources)
