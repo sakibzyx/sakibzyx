@@ -1,15 +1,10 @@
 ## Md Sakibul Hasan
-**Civil Engineering Student | Structural Engineering & Engineering Automation**
+**Civil Engineering Student**
 
 B.Sc. in Civil Engineering candidate at **Dhaka University of Engineering & Technology (DUET), Gazipur, Bangladesh**. I combine core Civil Engineering principles with **Python** and **Excel automation** to build practical tools for structural analysis, reinforced concrete design, and construction estimation.
 
 ### Field of Interest
 Structural Engineering • Structural Analysis • Earthquake Engineering • Seismic-Resistant Design • Sustainable Infrastructure
-
-### Focus Areas
-- **Structural Engineering:** Developing Python-based tools for structural analysis and reinforced concrete design
-- **Quantity Estimation & Cost Analysis:** Building structured estimation workflows for construction projects
-- **Engineering Education:** Producing tutorials on engineering software, Python for Civil Engineers, and fundamental concepts
 
 ### Technical Skills
 
@@ -20,7 +15,7 @@ Structural Engineering • Structural Analysis • Earthquake Engineering • Se
 | **Productivity Tools** | MS Word, MS Excel, MS PowerPoint, Canva |
 | **Development & Typesetting** | Git, GitHub, Linux, VS Code, LaTeX |
 
-[![Skills](https://skillicons.dev/icons?i=python,git,github,linux,vscode,latex)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=python,git,github,,vscode,latex)]
 
 ### Featured Projects
 
