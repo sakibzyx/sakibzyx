@@ -13,7 +13,7 @@ Structural Engineering • Structural Analysis • Earthquake Engineering • Se
 | **Drafting & Analysis** | AutoCAD, ETABS |
 | **Programming Languages** | Python |
 | **Productivity Tools** | MS Word, MS Excel, MS PowerPoint, Canva |
-| **Development & Typesetting** | Git, GitHub, Linux, VS Code, LaTeX |
+| **Development & Typesetting** | Git, GitHub, VS Code, LaTeX |
 
 [![Skills](https://skillicons.dev/icons?i=python,git,github,,vscode,latex)]
 
