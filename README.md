@@ -13,15 +13,18 @@ Structural Engineering • Structural Analysis • Earthquake Engineering • Se
 | **Drafting & Analysis** | AutoCAD, ETABS |
 | **Programming Languages** | Python |
 | **Productivity Tools** | MS Word, MS Excel, MS PowerPoint, Canva |
-| **Development & Typesetting** | Git, GitHub, VS Code, LaTeX |
+| **Development & Typesetting** | Git, GitHub, VS Code |
 
 ### Featured Projects
+
+**[ACI Concrete Mix Design](https://github.com/sakibzyx/ACI-Concrete-Mix-Design/)**
+A Python-based Concrete Mix Design Calculator with step-by-step calculations, SI & Inch-Pound units, trial-batch adjustment, and PDF report generation.
 
 **[Development Length Calculator](https://sakibzyx.github.io/Development-Length/)**
 A Python-based tool that computes tension and compression development lengths for reinforcing bars in accordance with ACI 318 provisions.
 
-**[Structural Beam Analyzer & Deflection Solver](https://sakibzyx.github.io/projects)**
-A Python-based beam analysis and deflection solver developed to support Civil Engineering coursework.
+**[Determinate Beam Analysis](https://github.com/sakibzyx/Determinate-Beam-Analysis/)**
+A Python-based beam analysis tool that calculates reactions, forces, slope, and deflection, then generates engineering diagrams and a PDF report.
 
 **[G+5 Residential Building: Estimation & Cost Analysis System](https://sakibzyx.github.io/resources)**
 An Excel-based estimation system for a six-story residential building, including floor-wise quantity take-offs, a Bill of Quantities (BOQ), a WBS dashboard, and a 16-section project report.
