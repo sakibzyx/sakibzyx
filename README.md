@@ -24,7 +24,7 @@ A Python-based Concrete Mix Design Calculator with step-by-step calculations, SI
 A Python-based tool that computes tension and compression development lengths for reinforcing bars in accordance with ACI 318 provisions.
 
 - **[Determinate Beam Analysis](https://github.com/sakibzyx/Determinate-Beam-Analysis/)**
-- A Python-based beam analysis tool that calculates reactions, forces, slope, and deflection, then generates engineering diagrams and a PDF report.
+A Python-based beam analysis tool that calculates reactions, forces, slope, and deflection, then generates engineering diagrams and a PDF report.
 
 - **[G+5 Residential Building: Estimation & Cost Analysis System](https://sakibzyx.github.io/resources)**
 An Excel-based estimation system for a six-story residential building, including floor-wise quantity take-offs, a Bill of Quantities (BOQ), a WBS dashboard, and a 16-section project report.
