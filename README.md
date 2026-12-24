@@ -17,7 +17,7 @@ Structural Engineering • Structural Analysis • Earthquake Engineering • Se
 
 ### Featured Projects
 
-- **[ACI Concrete Mix Design](https://github.com/sakibzyx/ACI-Concrete-Mix-Design/)**
+- **[ACI Concrete Mix Design Calculator](https://github.com/sakibzyx/ACI-Concrete-Mix-Design-Calculator/)**
 A Python-based Concrete Mix Design Calculator with step-by-step calculations, SI & Inch-Pound units, trial-batch adjustment, and PDF report generation.
 
 - **[Development Length Calculator](https://sakibzyx.github.io/Development-Length/)**
